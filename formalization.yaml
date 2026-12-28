@@ -1,0 +1,92 @@
+version: v0.4
+project:
+  name: Ben Green's Open Problems Suite (8 Theorems in Additive Combinatorics & Analysis) in Lean 4
+  description: "Unified modular Lean 4 / Mathlib formalization proving eight research-level
+    solved theorems from Ben Green's 100 Open Problems (#15, #35, #40, #51, #76, #82, #89)
+    in additive combinatorics, harmonic analysis, and discrete geometry."
+  authors:
+  - 洪浩淼 (Hong Haomiao)
+  license: Apache-2.0
+  responsible_maintainers:
+  - 洪浩淼 (Hong Haomiao)
+classification:
+  arxiv:
+  - math.CO
+  - math.NT
+  - math.CA
+  msc2020:
+  - 11B25
+  - 05D10
+  - 42A05
+sources:
+- title: 100 Open Problems (Ben Green)
+  authors:
+  - Ben Green
+  location: https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf
+  type: paper
+  relationship: formalizes
+  note: Problems #15 (4-AP-free Lipschitz graphs), #35 (autoconvolution c(2) >= sqrt(4/7)), #40 (binary Hamming covering densities f(2) <= 1.4238 and f_tilde(2) = 1), #51 (Ruzsa upper bound on APs in A+A), #76 (axis-parallel rectangle epsilon-nets), #82 (zeros of cosine polynomials), and #89 (codimension-1 stability of majority).
+- title: google-deepmind/formal-conjectures (FormalConjectures/GreensOpenProblems/{15,35,40,51,76,82,89}.lean)
+  location: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/GreensOpenProblems
+  type: other
+  relationship: adapts
+  note: "Target statements adapted verbatim from upstream commit da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b."
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/GreensOpenProblems
+  relationship: adapts
+  note: Consolidates eight individual dumbjack formalizations from GreensOpenProblems/{15,35,40,51,76,82,89}.lean.
+status:
+  scope: Unified modular Lean 4 formalization by Gemini Neon of eight theorems from Ben Green's Open Problems (0 sorry in Solution.lean and all GreenSuite/*.lean proof modules; Challenge.lean intentionally retains the sorry placeholders for comparator statement verification).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+build:
+  lean_toolchain: leanprover/lean4:v4.36.0
+  mathlib_rev: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+  command: lake build Challenge Solution
+automation:
+  methods:
+  - method: agent
+    models:
+    - Gemini Neon
+    framework: Lean 4 proof development
+    tool_setup: Lean 4, Mathlib and Lake
+  notes: Hong Haomiao (@dumbjack) directed the project, established the research selection
+    criteria and maintains the repository. Gemini Neon generated and refined the Lean
+    formalization. The proof was mechanically checked using Lean 4 and Mathlib. No
+    independent human review of the mathematical proof is claimed.
+review:
+  status: agent-reviewed
+  notes: Mechanically checked via Lake build, standalone lean -o re-compilation, axiom
+    checks, and pp.all parity checks. No independent human review of the mathematical
+    proof is claimed.
+alignment:
+  namespace: GreenSuite
+  statements:
+  - name: Green15.green_15_ap4
+    status: exact
+    note: Exact match verified against FormalConjectures/GreensOpenProblems/15.lean.
+  - name: Green35.variants.c_2_lower
+    status: exact
+    note: Exact match verified against FormalConjectures/GreensOpenProblems/35.lean.
+  - name: Green40.green_40.upper_bound_f_two
+    status: exact
+    note: Exact match verified against FormalConjectures/GreensOpenProblems/40.lean.
+  - name: Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two
+    status: exact
+    note: Exact match verified against FormalConjectures/GreensOpenProblems/40.lean.
+  - name: Green51.green_51.upper_ap
+    status: exact
+    note: Exact match verified against FormalConjectures/GreensOpenProblems/51.lean.
+  - name: Green76.green_76.variants.subset_log_log
+    status: exact
+    note: Exact match verified against FormalConjectures/GreensOpenProblems/76.lean.
+  - name: Green82.green_82_upper_bound
+    status: exact
+    note: Exact match verified against FormalConjectures/GreensOpenProblems/82.lean.
+  - name: Green89.green_89.variants.majority_lower_bound
+    status: exact
+    note: Exact match verified against FormalConjectures/GreensOpenProblems/89.lean.

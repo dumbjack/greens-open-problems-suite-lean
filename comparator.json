@@ -1,0 +1,39 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Green15.green_15_ap4",
+    "Green35.variants.c_2_lower",
+    "Green40.green_40.upper_bound_f_two",
+    "Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two",
+    "Green51.green_51.upper_ap",
+    "Green76.green_76.variants.subset_log_log",
+    "Green82.green_82_upper_bound",
+    "Green89.green_89.variants.majority_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false,
+  "definition_names": [
+    "Set.IsAPOfLengthWith",
+    "Set.IsAPOfLength",
+    "Set.IsAPOfLengthFree",
+    "Green35.IsUnitIntervalDensity",
+    "Green35.c",
+    "Green40.hammingBall",
+    "Green40.hammingBallFinset",
+    "Green40.IsCoveringSubspace",
+    "Green40.minDensity",
+    "Green40.f",
+    "Green40.IsCoveringFinset",
+    "Green40.minDensityFinset",
+    "Green40.f_tilde",
+    "Green51.guaranteedMaxAPLength",
+    "Green76.HitsRichRectangles",
+    "Green89.subspaceDensity",
+    "Green89.IsCodimOneStable"
+  ]
+}
