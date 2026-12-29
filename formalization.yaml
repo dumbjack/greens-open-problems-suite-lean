@@ -19,24 +19,134 @@ classification:
   - 05D10
   - 42A05
 sources:
-- title: 100 Open Problems (Ben Green)
+- title: 100 Open Problems
   authors:
   - Ben Green
   location: https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf
   type: paper
-  relationship: formalizes
-  note: Problems #15 (4-AP-free Lipschitz graphs), #35 (autoconvolution c(2) >= sqrt(4/7)), #40 (binary Hamming covering densities f(2) <= 1.4238 and f_tilde(2) = 1), #51 (Ruzsa upper bound on APs in A+A), #76 (axis-parallel rectangle epsilon-nets), #82 (zeros of cosine polynomials), and #89 (codimension-1 stability of majority).
+  relationship: background
+  note: Problem source for Problems #15, #35, #40, #51, #76, #82, and #89.
 - title: google-deepmind/formal-conjectures (FormalConjectures/GreensOpenProblems/{15,35,40,51,76,82,89}.lean)
   location: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/GreensOpenProblems
   type: other
   relationship: adapts
-  note: "Target statements adapted verbatim from upstream commit da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b."
+  note: Target Lean statements and definitions adapted verbatim from upstream commit da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b (Apache-2.0).
+- title: Avoiding Three Consecutive Blocks of the Same Size and Same Sum
+  authors:
+  - Julien Cassaigne
+  - James D. Currie
+  - Luke Schaeffer
+  - Jeffrey Shallit
+  location: https://arxiv.org/abs/1106.5204
+  type: paper
+  relationship: formalizes
+  note: Published in Journal of the ACM 61(2) (2014), 1-17. Actual proof method formalized in GreenSuite/Green15.lean for Green15.green_15_ap4 (3-uniform substitution with weights 0, 1, -1 giving an explicit 13-Lipschitz 4-AP-free graph).
+- title: On 4-term arithmetic progressions in the graphs of Lipschitz functions
+  authors:
+  - Tom C. Brown
+  - Veselin Jungić
+  - Andrew Poelstra
+  location: https://arxiv.org/abs/1304.1829
+  type: paper
+  relationship: background
+  note: Published in Integers 14 (2014), A43. Original mathematical proof of the existence of a Lipschitz function with a 4-AP-free graph (Green #15).
+- title: The number of squares and B_h[g]-sets
+  authors:
+  - Ben Green
+  location: https://doi.org/10.4064/aa100-4-6
+  type: paper
+  relationship: formalizes
+  note: Published in Acta Arithmetica 100(4) (2001), 365-390. Actual proof formalized in GreenSuite/Green35.lean for Green35.variants.c_2_lower (c(2) >= sqrt(4/7) via orthogonal half-integer cosine dual certificate).
+- title: Asymptotically optimal binary linear covering codes of radius two
+  authors:
+  - Kohlmeyer
+  - Liam Kruer
+  location: https://liamkruer.com/assets/work/conjectures/problems/green-40/paper/proof.pdf
+  type: paper
+  relationship: formalizes
+  note: Actual proof formalized in GreenSuite/Green40.lean (UpperBoundFTwo.f_two_le_one) proving f(2) <= 1 via binary quadratic doubling and parity-check covering codes, which implies both Green40.green_40.upper_bound_f_two (f(2) <= 1.4238) and Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two (f_tilde(2) = 1).
+- title: Covering Codes
+  authors:
+  - Gérard Cohen
+  - Iiro Honkala
+  - Simon Litsyn
+  - Antoine Lobstein
+  location: North-Holland Mathematical Library, Vol. 54, Elsevier (1997)
+  type: book
+  relationship: background
+  note: Classical source of the f(2) <= 1.4238 upper bound stated in Green #40.
+- title: Covering codes
+  authors:
+  - René Struik
+  location: PhD Thesis, Eindhoven University of Technology (1994)
+  type: other
+  relationship: background
+  note: Original proof of f_tilde(2) = 1 for arbitrary subsets of F_2^n (Green #40); in GreenSuite/Green40.lean this is deduced directly from 1 <= f_tilde(2) <= f(2) <= 1.
+- title: Arithmetic progressions in sumsets
+  authors:
+  - Imre Z. Ruzsa
+  location: https://doi.org/10.4064/aa-60-2-191-202
+  type: paper
+  relationship: formalizes
+  note: Published in Acta Arithmetica 60(2) (1991), 191-202. Actual proof formalized in GreenSuite/Green51.lean for Green51.green_51.upper_ap (Theorem 1 upper bound on arithmetic progressions in A + A).
+- title: Small-size epsilon-nets for axis-parallel rectangles and boxes
+  authors:
+  - Boris Aronov
+  - Esther Ezra
+  - Micha Sharir
+  location: https://doi.org/10.1137/090762968
+  type: paper
+  relationship: formalizes
+  note: Published in SIAM Journal on Computing 39(7) (2010), 3248-3282. Actual proof (Theorem 2.2) formalized in GreenSuite/Green76.lean for Green76.green_76.variants.subset_log_log.
+- title: Cosine polynomials with few zeros
+  authors:
+  - Tomas Juškevičius
+  - Julian Sahasrabudhe
+  location: https://arxiv.org/abs/2005.01695
+  type: paper
+  relationship: formalizes
+  note: Published in Bulletin of the London Mathematical Society 53(3) (2021), 877-892. Actual proof formalized in GreenSuite/Green82.lean for Green82.green_82_upper_bound.
+- title: Searching for Regularity in Bounded Functions
+  authors:
+  - Siddharth Iyer
+  - Michael Whitmeyer
+  location: https://doi.org/10.4230/LIPIcs.ICALP.2023.83
+  type: paper
+  relationship: formalizes
+  note: Published in ICALP 2023, LIPIcs Vol. 261, pp. 83:1-83:20 (arXiv:2207.13312). Actual proof (Lemma 4.11) formalized in GreenSuite/Green89.lean for Green89.green_89.variants.majority_lower_bound.
 related_formalizations:
 - id: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/GreensOpenProblems
   relationship: adapts
-  note: Consolidates eight individual dumbjack formalizations from GreensOpenProblems/{15,35,40,51,76,82,89}.lean.
+  note: Upstream problem statements and definitions adapted verbatim (Apache-2.0).
+- id: https://github.com/dumbjack/green-15-ap4-lean/tree/02878919ad13d47b62a468a1aeec2a74fea5302f
+  relationship: supersedes
+  note: Original standalone formalization of Green15.green_15_ap4 by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly and refactored into GreenSuite/Green15.lean with shared definitions in GreenSuite/Common.lean.
+- id: https://github.com/dumbjack/green-35-c2-lower-lean/tree/1bf500eb4c762f1ac4525974c37455a1931cec53
+  relationship: supersedes
+  note: Original standalone formalization of Green35.variants.c_2_lower by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in GreenSuite/Green35.lean.
+- id: https://github.com/dumbjack/green-40-upper-bound-f-two-lean/tree/29c296e5dd4f6e48dda2b131ae76e303aee2cef9
+  relationship: supersedes
+  note: Original standalone formalization of Green40.green_40.upper_bound_f_two by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused and merged with arbitrary_subsets_sanity_f_tilde_two in GreenSuite/Green40.lean.
+- id: https://github.com/dumbjack/green-40-arbitrary-subsets-f-tilde-two-lean/tree/d28c3dc6f6d317dfb5521b80dbde9f6947396e49
+  relationship: supersedes
+  note: Original standalone formalization of Green40.green_40.variants.arbitrary_subsets_sanity_f_tilde_two by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused and merged in GreenSuite/Green40.lean.
+- id: https://github.com/dumbjack/green-51-upper-ap-lean/tree/15d3ab16ef3c7348f955f0ec783aacd73c82beb4
+  relationship: supersedes
+  note: Original standalone formalization of Green51.green_51.upper_ap by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in GreenSuite/Green51.lean with shared AP definitions in GreenSuite/Common.lean.
+- id: https://github.com/dumbjack/green-76-subset-log-log-lean/tree/0d771a2c9b5700ec5568be1c58fc532da5401633
+  relationship: supersedes
+  note: Original standalone formalization of Green76.green_76.variants.subset_log_log by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in GreenSuite/Green76.lean.
+- id: https://github.com/dumbjack/green-76-combined-lean/tree/7eab2e2396f3e0384491da71a32e6692a1bd231a
+  relationship: related
+  note: Earlier two-theorem Green #76 bundle by Hong Haomiao (@dumbjack, Apache-2.0) sharing the subset_log_log proof.
+- id: https://github.com/dumbjack/green-82-upper-bound-lean/tree/22dbc7e2a321d1e69e416ff76e899b24c8a371a1
+  relationship: supersedes
+  note: Original standalone formalization of Green82.green_82_upper_bound by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in GreenSuite/Green82.lean.
+- id: https://github.com/dumbjack/green-89-majority-lower-bound-lean/tree/613d80302372fc75248c4816d38d48acc962ff56
+  relationship: supersedes
+  note: Original standalone formalization of Green89.green_89.variants.majority_lower_bound by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in GreenSuite/Green89.lean with shared F_2^n definitions in GreenSuite/Common.lean.
 status:
-  scope: Unified modular Lean 4 formalization by Gemini Neon of eight theorems from Ben Green's Open Problems (0 sorry in Solution.lean and all GreenSuite/*.lean proof modules; Challenge.lean intentionally retains the sorry placeholders for comparator statement verification).
+  scope: Unified modular Lean 4 formalization of eight theorems from Ben Green's Open Problems (0 sorry in Solution.lean and all GreenSuite/*.lean proof modules; Challenge.lean intentionally retains sorry placeholders for Palomar comparator statement verification).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -54,10 +164,11 @@ automation:
     - Gemini Neon
     framework: Lean 4 proof development
     tool_setup: Lean 4, Mathlib and Lake
-  notes: Hong Haomiao (@dumbjack) directed the project, established the research selection
-    criteria and maintains the repository. Gemini Neon generated and refined the Lean
-    formalization. The proof was mechanically checked using Lean 4 and Mathlib. No
-    independent human review of the mathematical proof is claimed.
+  notes: Hong Haomiao directed the project, established the research selection criteria,
+    coordinated the AI-assisted workflow, and maintains the repository. Gemini Neon
+    generated and refined the Lean formalization and assisted with verification under
+    human direction. The proof was mechanically checked using Lean 4 and Mathlib.
+    No independent human review of the mathematical proof is claimed.
 review:
   status: agent-reviewed
   notes: Mechanically checked via Lake build, standalone lean -o re-compilation, axiom
