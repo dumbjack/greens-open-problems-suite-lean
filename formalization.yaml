@@ -25,7 +25,7 @@ sources:
   location: https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf
   type: paper
   relationship: background
-  note: Problem source for Problems #15, #35, #40, #51, #76, #82, and #89.
+  note: "Problem source for Problems #15, #35, #40, #51, #76, #82, and #89."
 - title: google-deepmind/formal-conjectures (FormalConjectures/GreensOpenProblems/{15,35,40,51,76,82,89}.lean)
   location: https://github.com/google-deepmind/formal-conjectures/tree/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/GreensOpenProblems
   type: other
@@ -49,7 +49,7 @@ sources:
   location: https://arxiv.org/abs/1304.1829
   type: paper
   relationship: background
-  note: Published in Integers 14 (2014), A43. Original mathematical proof of the existence of a Lipschitz function with a 4-AP-free graph (Green #15).
+  note: "Published in Integers 14 (2014), A43. Original mathematical proof of the existence of a Lipschitz function with a 4-AP-free graph (Green #15)."
 - title: The number of squares and B_h[g]-sets
   authors:
   - Ben Green
@@ -74,14 +74,14 @@ sources:
   location: North-Holland Mathematical Library, Vol. 54, Elsevier (1997)
   type: book
   relationship: background
-  note: Classical source of the f(2) <= 1.4238 upper bound stated in Green #40.
+  note: "Classical source of the f(2) <= 1.4238 upper bound stated in Green #40."
 - title: Covering codes
   authors:
   - René Struik
   location: PhD Thesis, Eindhoven University of Technology (1994)
   type: other
   relationship: background
-  note: Original proof of f_tilde(2) = 1 for arbitrary subsets of F_2^n (Green #40); in GreenSuite/Green40.lean this is deduced directly from 1 <= f_tilde(2) <= f(2) <= 1.
+  note: "Original proof of f_tilde(2) = 1 for arbitrary subsets of F_2^n (Green #40); in GreenSuite/Green40.lean this is deduced directly from 1 <= f_tilde(2) <= f(2) <= 1."
 - title: Arithmetic progressions in sumsets
   authors:
   - Imre Z. Ruzsa
@@ -138,7 +138,7 @@ related_formalizations:
   note: Original standalone formalization of Green76.green_76.variants.subset_log_log by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in GreenSuite/Green76.lean.
 - id: https://github.com/dumbjack/green-76-combined-lean/tree/7eab2e2396f3e0384491da71a32e6692a1bd231a
   relationship: related
-  note: Earlier two-theorem Green #76 bundle by Hong Haomiao (@dumbjack, Apache-2.0) sharing the subset_log_log proof.
+  note: "Earlier two-theorem Green #76 bundle by Hong Haomiao (@dumbjack, Apache-2.0) sharing the subset_log_log proof."
 - id: https://github.com/dumbjack/green-82-upper-bound-lean/tree/22dbc7e2a321d1e69e416ff76e899b24c8a371a1
   relationship: supersedes
   note: Original standalone formalization of Green82.green_82_upper_bound by Hong Haomiao (@dumbjack, Apache-2.0); proof code reused directly in GreenSuite/Green82.lean.
